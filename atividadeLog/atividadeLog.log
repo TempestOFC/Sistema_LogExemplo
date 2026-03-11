@@ -1,0 +1,8 @@
+2026-03-10 21:22:29 [INFO] - Mensagem do módulo 1
+2026-03-10 21:22:29 [WARN] - Mensagem do módulo 2
+2026-03-10 21:22:29 [INFO] - App name from config: AtividadeLog v1.0
+2026-03-10 21:22:29 [ERROR] - Falha ao conectar no serviço X: timeout
+2026-03-10 21:23:05 [INFO] - Mensagem do módulo 1
+2026-03-10 21:23:05 [WARN] - Mensagem do módulo 2
+2026-03-10 21:23:05 [INFO] - App name from config: AtividadeLog v1.0
+2026-03-10 21:23:05 [ERROR] - Falha ao conectar no serviço X: timeout
